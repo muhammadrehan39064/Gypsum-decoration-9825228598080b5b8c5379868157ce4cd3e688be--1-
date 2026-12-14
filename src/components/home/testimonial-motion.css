@@ -1,0 +1,11 @@
+.testimonial-motion{min-width:0}
+.testimonial-toolbar{display:flex;justify-content:flex-end;margin-bottom:12px}
+.testimonial-toggle{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:9px 15px;border:1px solid #b8a78e;border-radius:0;background:var(--surface);color:var(--ink);font-size:.875rem}
+.testimonial-toggle:hover{background:var(--stone)}
+.testimonial-viewport{display:flex;gap:24px;min-width:0;width:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:12px 0 20px}
+.testimonial-viewport::-webkit-scrollbar{display:none}
+.testimonial-viewport:focus-visible{outline:2px solid var(--bronze);outline-offset:3px}
+.testimonial-viewport>.testimonial-card{flex:0 0 calc((100% - 48px)/3);max-width:none;scroll-snap-align:start}
+.testimonial-viewport blockquote p{font-size:16px}
+@media(max-width:1000px){.testimonial-viewport>.testimonial-card{flex-basis:calc((100% - 24px)/2)}}
+@media(max-width:600px){.testimonial-viewport>.testimonial-card{flex-basis:100%}}

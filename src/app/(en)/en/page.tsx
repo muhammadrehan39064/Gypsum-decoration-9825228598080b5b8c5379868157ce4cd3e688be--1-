@@ -1,0 +1,26 @@
+import Image from '@/components/ui/optimized-image';
+import HeroImage from '@/components/home/hero-image';
+import Testimonials from '@/components/home/testimonials';
+import CoverageBanner from '@/components/home/coverage-banner';
+import Link from 'next/link';
+import { Check, MapPin, Layers3, Lightbulb, Palette } from 'lucide-react';
+import { ContactButton, ContactSection, SectionHeading } from '@/components/ui/elements';
+import ServiceCard from '@/components/services/service-card';
+import Process from '@/components/home/process';
+import { englishServices as services, englishFaqs as faqs } from '@/data/en';
+import { pageMetadata } from '@/lib/metadata';
+export const metadata = pageMetadata('Riyadh Gypsum Decor | Ceilings, Walls & Painting', 'Interior decoration in Riyadh, bringing together gypsum board, ceilings, lighting, and painting. Explore our services and gallery, then discuss your project with us.', '/', 'en');
+export default function Home() {
+  return <>
+    <section className="hero container"><div className="hero-copy"><span className="eyebrow location"><MapPin size={16} aria-hidden="true"/>Private homes & villas · Riyadh</span><h1>A space of your own.<br/>A sense of <em>distinction.</em></h1><p>Gypsum board, ceilings, and painting for villas and reception rooms.<br/>Light, materials, and colour, thoughtfully composed<br className="desktop-break"/> around the way you live.</p><div className="hero-actions"><ContactButton>Discuss your project</ContactButton><Link prefetch={false} className="button button-outline" href="/en/gallery">Explore the designs</Link></div><div className="hero-note"><span className="fine-line"/>From the first idea to the final touch</div></div><div className="hero-art"><HeroImage locale="en" alt="Contemporary villa majlis with timber, natural stone, and concealed ceiling lighting"/><div className="hero-caption"><span>Quiet beauty. Lasting character.</span><small>Ceilings · Lighting · Details</small></div></div></section>
+    <div className="expertise-strip"><div className="container"><span><Layers3 size={21}/>Balanced gypsum board details</span><span><Lightbulb size={21}/>Ceilings that work with the light</span><span><Palette size={21}/>Colours that complete the space</span></div></div>
+    <section className="section container"><div className="section-top"><SectionHeading eyebrow="What we bring to your space" title="Every detail, in its place." text="Coordinated interior services, bringing ideas and careful execution together."/><Link prefetch={false} href="/en/services" className="text-link">Discover all our services</Link></div><div className="services-grid">{services.slice(0,3).map(s => <ServiceCard locale="en" key={s.slug} service={s}/>)}</div></section>
+    <section className="section story-section"><div className="container story-grid"><div className="story-image"><Image src="/images/gallery/recessed-ceiling-layout.webp" alt="Supplied installation photo of a gypsum ceiling with linear lighting openings before finishing" fill sizes="(max-width:760px) 100vw, 45vw"/><span className="image-label">During installation · Supplied photo</span></div><div className="story-copy"><SectionHeading eyebrow="Behind every beautiful space" title="Beauty starts with the details you do not see." text="Before colour and lighting come careful planning and surface preparation. We discuss the options and connect the details, so each decision has a purpose."/><ul className="check-list">{['A design suited to the dimensions and use of the room', 'Coordinated ceilings, walls, and lighting', 'A clear scope before work begins'].map(t => <li key={t}><Check size={18} aria-hidden="true"/>{t}</li>)}</ul><Link prefetch={false} href="/en/about" className="text-link">Get to know us</Link></div></div></section>
+    <Process locale="en"/>
+    <section className="section container"><div className="section-top"><SectionHeading eyebrow="From images to ideas" title="Details worth a closer look." text="Installation photos and reference ideas to help you imagine your space."/><Link prefetch={false} href="/en/gallery" className="text-link">View the gallery</Link></div><div className="home-gallery">{[{src:'/images/gallery/minimal-living-reference.webp',alt:'Reference concept for a neutral living room',label:'Warm simplicity',type:'Reference concept'},{src:'/images/gallery/corridor-lighting.webp',alt:'Linear lighting in a corridor ceiling',label:'Lines of light',type:'Supplied finishing photo'},{src:'/images/services/arched-wall-niche.webp',alt:'An arched wall niche before finishing',label:'Wall details',type:'Supplied installation photo'}].map(i => <Link prefetch={false} href="/en/gallery" key={i.src}><figure><div><Image src={i.src} alt={i.alt} fill sizes="(max-width:600px) 100vw, 33vw"/></div><figcaption><h3>{i.label}</h3><span>{i.type}</span></figcaption></figure></Link>)}</div></section>
+    <CoverageBanner locale="en"/>
+    <Testimonials locale="en"/>
+    <section className="section faq-section"><div className="container faq-grid"><SectionHeading eyebrow="Before we begin" title="Questions on your mind?" text="Answers to help you take the first step with confidence."/><div className="faq-list">{faqs.map(([q,a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}</div></div></section>
+    <ContactSection locale="en"/>
+  </>;
+}

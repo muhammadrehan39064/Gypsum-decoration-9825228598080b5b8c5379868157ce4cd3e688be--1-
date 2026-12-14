@@ -1,0 +1,6 @@
+{
+  "liveServer.settings.root": "/out",
+  "liveServer.settings.port": 5500,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "livePreview.serverRoot": "out"
+}

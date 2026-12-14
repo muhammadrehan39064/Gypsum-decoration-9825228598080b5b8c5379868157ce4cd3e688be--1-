@@ -1,0 +1,58 @@
+{
+  "ar-desktop": {
+    "score": 100,
+    "lighthouseVersion": "13.6.0",
+    "hostBenchmarkIndex": 811,
+    "metrics": {
+      "first-contentful-paint": "0.3\u00a0s",
+      "largest-contentful-paint": "0.8\u00a0s",
+      "total-blocking-time": "30\u00a0ms",
+      "cumulative-layout-shift": "0",
+      "speed-index": "0.5\u00a0s"
+    },
+    "fontBytes": 32158,
+    "scriptBytes": 145120
+  },
+  "ar-mobile": {
+    "score": 83,
+    "lighthouseVersion": "13.6.0",
+    "hostBenchmarkIndex": 808,
+    "metrics": {
+      "first-contentful-paint": "1.0\u00a0s",
+      "largest-contentful-paint": "3.1\u00a0s",
+      "total-blocking-time": "450\u00a0ms",
+      "cumulative-layout-shift": "0",
+      "speed-index": "1.5\u00a0s"
+    },
+    "fontBytes": 32158,
+    "scriptBytes": 145120
+  },
+  "en-desktop": {
+    "score": 99,
+    "lighthouseVersion": "13.6.0",
+    "hostBenchmarkIndex": 784,
+    "metrics": {
+      "first-contentful-paint": "0.3\u00a0s",
+      "largest-contentful-paint": "0.8\u00a0s",
+      "total-blocking-time": "80\u00a0ms",
+      "cumulative-layout-shift": "0",
+      "speed-index": "0.5\u00a0s"
+    },
+    "fontBytes": 0,
+    "scriptBytes": 145073
+  },
+  "en-mobile": {
+    "score": 76,
+    "lighthouseVersion": "13.6.0",
+    "hostBenchmarkIndex": 804.5,
+    "metrics": {
+      "first-contentful-paint": "1.0\u00a0s",
+      "largest-contentful-paint": "2.7\u00a0s",
+      "total-blocking-time": "840\u00a0ms",
+      "cumulative-layout-shift": "0",
+      "speed-index": "1.4\u00a0s"
+    },
+    "fontBytes": 0,
+    "scriptBytes": 145073
+  }
+}

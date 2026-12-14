@@ -1,0 +1,254 @@
+{
+  "images": [
+    {
+      "id": 1,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.47.jpeg",
+      "width": 3024,
+      "height": 4032,
+      "sha256": "a2743810894e430fe4fe7a08ad3aed5143ec7f61150730fee7e2452aa20de564"
+    },
+    {
+      "id": 2,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.48 (1).jpeg",
+      "width": 736,
+      "height": 899,
+      "sha256": "cb8e3e800db5e16a9bd1a264ac1cb79270e17b020d77ed4a1590b62bff9c415e"
+    },
+    {
+      "id": 3,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.48.jpeg",
+      "width": 1218,
+      "height": 1600,
+      "sha256": "bb9fb56f902c156467927d7e89e443fd7a6842535533c87da456746fd0650a08"
+    },
+    {
+      "id": 4,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.49 (1).jpeg",
+      "width": 736,
+      "height": 979,
+      "sha256": "b4c2a556a4961019a308e726f879f75b3495a282ce98fa9d9c5078ac865dc967"
+    },
+    {
+      "id": 5,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.49.jpeg",
+      "width": 736,
+      "height": 1117,
+      "sha256": "3e73f8e98c6cf0147b7f0bb2e216b743c412182b20291ab2d3dd90b68a1259e1"
+    },
+    {
+      "id": 6,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.50 (1).jpeg",
+      "width": 900,
+      "height": 1600,
+      "sha256": "b97fac588e4b17faa08dea9e18fabcf8602c5289c7f89ed882bbc4daa761745e"
+    },
+    {
+      "id": 7,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.50.jpeg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "8fba639cc71c98f14a9b26d70b20fa9cd1e932f2ff74646c3ad4630765ed0f20"
+    },
+    {
+      "id": 8,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.51 (1).jpeg",
+      "width": 736,
+      "height": 899,
+      "sha256": "cb8e3e800db5e16a9bd1a264ac1cb79270e17b020d77ed4a1590b62bff9c415e"
+    },
+    {
+      "id": 9,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.51.jpeg",
+      "width": 736,
+      "height": 920,
+      "sha256": "919e36bb8b18a2fe7cca3bd64ed3f9d74ce5b9efcf252b1177795dcac0e9388c"
+    },
+    {
+      "id": 10,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.52 (1).jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "ad2389f311b6c787b5431ea1f7f249912431baf09f97825c6393d98820eb5319"
+    },
+    {
+      "id": 11,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.52.jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "64d253b1668259f2c88e70856762b789bb30915031ba5bb603cdb77c96ea78c0"
+    },
+    {
+      "id": 12,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.53 (1).jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "360ba5920aea8e6dfd3cda128ecf997d296dddca791611dada003c930958ae98"
+    },
+    {
+      "id": 13,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.53.jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "b81634f717effde894126eb8693787e9f814e13733968d6204a8c4331992aad4"
+    },
+    {
+      "id": 14,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.54 (1).jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "a273c59f4800309571737785de003684d7884d71314581379a61aad4caec314c"
+    },
+    {
+      "id": 15,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.54 (2).jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "6c5fd50c046d39697e8b167390a99e1c92ebce5339168fe0c781804a8b05f446"
+    },
+    {
+      "id": 16,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.54.jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "a12e366c2799d3f86b6e3fdaa44ae63bbfd9328ce2bcd121614e80e92dd6a772"
+    },
+    {
+      "id": 17,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.55 (1).jpeg",
+      "width": 720,
+      "height": 1280,
+      "sha256": "c9dc800e536439cff4a282a2fdb2aacfa247d26d88ee18dc8667ecff1da9fa3c"
+    },
+    {
+      "id": 18,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.55.jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "22380d066a82dd4e1d644d800b558ab7c2d5597a081432ebd5fa7321ff6fea25"
+    },
+    {
+      "id": 19,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.56 (1).jpeg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "5fdb2852380bea109fb19055ff9bc59112998facce98ea00628d6706f3500eb1"
+    },
+    {
+      "id": 20,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.56.jpeg",
+      "width": 720,
+      "height": 1280,
+      "sha256": "f9aab25b706b331c5cc9d358edd39e5ac85ae6da61c376ff348681f1cf74e3d6"
+    },
+    {
+      "id": 21,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.57 (1).jpeg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "27914c294a50eb51d282e27be21ded52271c35d4796e616dc5f8f0dfdc9198e8"
+    },
+    {
+      "id": 22,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.57 (2).jpeg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "df301c71ed32d981ad00220896266d7f3e65e17231228ac626fd409185e4415e"
+    },
+    {
+      "id": 23,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.57.jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "2423d9a10fccd447e8db0dfa53d903e9f289abc597bc25fe6a832df3de79d6e2"
+    },
+    {
+      "id": 24,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.58 (1).jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "5ba7d0c1fc03bd0c00d012d14977f9f3d73c57f9222c63bcda58807c334b0c4e"
+    },
+    {
+      "id": 25,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.58.jpeg",
+      "width": 1280,
+      "height": 960,
+      "sha256": "17642ec1478d263a561c7ff37e624116fd404323faf3d4d2590306dfdae1ebbb"
+    },
+    {
+      "id": 26,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.59 (1).jpeg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "ab130132815ad0b358a1e32f396cdc21ffe68755e495b1e363dfef9b2f4cf766"
+    },
+    {
+      "id": 27,
+      "name": "WhatsApp Image 2026-11-13 at 13.10.59.jpeg",
+      "width": 960,
+      "height": 1280,
+      "sha256": "5c70a4c9fdfe36e634d059a4380a6afe4bef57f52bc61282f0997bfac0e49256"
+    },
+    {
+      "id": 28,
+      "name": "WhatsApp Image 2026-11-13 at 13.11.00 (1).jpeg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "480c8050e538177dce6bd02c3a7fbe1ad21532e39eca55fa509185b3201a95c9"
+    },
+    {
+      "id": 29,
+      "name": "WhatsApp Image 2026-11-13 at 13.11.00 (2).jpeg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "d3d40fe2c68e25666453a7bbf097068ed4627a65753810c14dd04d535e48ea7e"
+    },
+    {
+      "id": 30,
+      "name": "WhatsApp Image 2026-11-13 at 13.11.00.jpeg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "90129109552e2c32768d4b6839dcd62f1b93959a51b143cb434efbdee3533624"
+    },
+    {
+      "id": 31,
+      "name": "WhatsApp Image 2026-11-13 at 13.11.01.jpeg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "e6cc2aebc901ca6298d7c203da813af7a4e1c9f91358b38e1b23b29d1439f636"
+    },
+    {
+      "id": 32,
+      "name": "WhatsApp Image 2026-11-13 at 13.11.02.jpeg",
+      "width": 1200,
+      "height": 1600,
+      "sha256": "416ac9f9e35b650e2be4a5958f72edfe32f3516956a96fb82705e813bf25ebfc"
+    }
+  ],
+  "similar": [
+    {
+      "a": 2,
+      "b": 8,
+      "difference": 0,
+      "exact": true
+    },
+    {
+      "a": 10,
+      "b": 13,
+      "difference": 4.9296875,
+      "exact": false
+    },
+    {
+      "a": 14,
+      "b": 16,
+      "difference": 5.37109375,
+      "exact": false
+    },
+    {
+      "a": 15,
+      "b": 18,
+      "difference": 2.6484375,
+      "exact": false
+    }
+  ]
+}

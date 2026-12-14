@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+
+# Next.js build output
+.next/
+out/
+build/
+dist/
+next-env.d.ts
+*.tsbuildinfo
+
+# Local environment files (keep the documented template)
+.env*
+!.env.example
+*.local
+
+# Test and coverage output
+coverage/
+playwright-report/
+test-results/
+.vercel/
+.netlify/
+
+# Logs and editor/OS files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+
+# Keep shared editor settings, ignore machine-specific ones.
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json

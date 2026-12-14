@@ -1,0 +1,45 @@
+{
+  "name": "riyadh-gypsum-decor",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "node scripts/build.mjs all",
+    "build:server": "node scripts/build.mjs server",
+    "build:static": "node scripts/build.mjs static",
+    "start": "next start",
+    "start:static": "node scripts/serve-static.mjs out",
+    "preview": "node scripts/serve-static.mjs out",
+    "clean": "node -e \"const fs=require('node:fs');for(const p of ['.next','out'])fs.rmSync(p,{recursive:true,force:true})\"",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "verify:site": "node scripts/verify-site.mjs",
+    "verify:a11y": "node scripts/verify-a11y.mjs",
+    "verify:responsive": "node scripts/verify-responsive.mjs",
+    "verify:i18n": "node scripts/verify-i18n.mjs",
+    "verify:slideshow": "node scripts/verify-slideshow.mjs",
+    "verify:testimonials": "node scripts/verify-testimonial-motion.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^1.77.0",
+    "next": "16.4.6",
+    "react": "19.3.0",
+    "react-dom": "19.3.0"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "playwright": "^1.66.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "4.3.3",
+    "typescript": "^5"
+  }
+}
